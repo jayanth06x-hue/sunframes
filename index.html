@@ -3,281 +3,324 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SUNFRAMES | Custom Gifts & Photo Frames</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SUNFRAMES — Gifts Made Personal</title>
+<meta name="description" content="Discover personalised photo frames, custom mugs, mobile covers and gifts at SUNFRAMES, Bhadrachalam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
+:root{
+ --bg:#070809;--white:#f7f7f5;--muted:#92969b;
+ --glass:rgba(255,255,255,.075);--line:rgba(255,255,255,.13);
+ --accent:#d7c5a1;--gold:#c9ad7c;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#faf9f6;color:#171717}
-a{text-decoration:none;color:inherit}
-button{cursor:pointer;font:inherit}
-.wrap{width:min(1160px,92%);margin:auto}
-.top{background:#171717;color:white;text-align:center;padding:10px;font-size:11px;letter-spacing:2px}
-nav{height:75px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}
-.logo{font-size:26px;font-weight:900;letter-spacing:-2px}
-.logo span{color:#ff6b35}
-.links{display:flex;gap:27px;font-size:13px;color:#555}
-.btn{display:inline-block;background:#171717;color:white;border:0;padding:14px 20px;border-radius:30px;font-weight:bold;font-size:12px}
-.orange{background:#ff6b35}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;padding:65px 0}
-.tag{font-size:11px;letter-spacing:2px;color:#ff6b35;font-weight:bold}
-h1{font-size:clamp(48px,7vw,82px);line-height:.96;letter-spacing:-5px;margin:20px 0}
-h1 span{color:#ff6b35}
-.hero p{color:#777;line-height:1.8;font-size:15px;max-width:440px}
-.actions{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}
-.heroimg{height:440px;border-radius:25px;overflow:hidden;position:relative}
-.heroimg img{width:100%;height:100%;object-fit:cover}
-.sticker{position:absolute;bottom:20px;left:20px;background:#d8ff72;padding:15px;border-radius:12px;font-weight:bold;transform:rotate(-4deg)}
-section{padding:55px 0}
-.heading{font-size:40px;letter-spacing:-2px;margin:10px 0 25px}
-.categories,.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.cat{height:225px;border-radius:18px;overflow:hidden;position:relative;background:#ddd}
-.cat img{width:100%;height:100%;object-fit:cover;transition:.4s}
-.cat:hover img{transform:scale(1.08)}
-.cat b{position:absolute;bottom:18px;left:15px;color:white;font-size:18px;text-shadow:0 2px 8px #000}
-.products{grid-template-columns:repeat(3,1fr)}
-.product{background:white;border:1px solid #eee;border-radius:18px;overflow:hidden}
-.product img{width:100%;height:220px;object-fit:cover}
-.productbody{padding:16px}
-.productbody h3{font-size:16px;margin-bottom:8px}
-.productbody p{font-size:12px;color:#888;margin-bottom:15px}
-.price{font-weight:bold;font-size:13px}
-.productbody button{float:right;background:#171717;color:white;border:0;border-radius:20px;padding:9px 13px;font-size:11px}
-.custom{background:#171717;color:white;border-radius:25px;padding:30px;display:grid;grid-template-columns:.8fr 1.2fr;gap:30px}
-.custom h2{font-size:43px;line-height:1.05;margin:15px 0}
-.custom p{color:#aaa;font-size:13px;line-height:1.8}
-.steps{margin-top:25px;line-height:3;font-size:13px;color:#ddd}
-.editor{background:#f4f0e9;color:#171717;padding:17px;border-radius:17px}
-.editorhead{display:flex;justify-content:space-between;font-size:11px;font-weight:bold;margin-bottom:12px}
-.stage{height:270px;border-radius:14px;background:radial-gradient(#fff,#ddd5ca);display:grid;place-items:center;perspective:900px;overflow:hidden}
-.mug{width:165px;height:180px;position:relative;background:linear-gradient(90deg,#ccc,#fff 25%,#f5f5f5 80%,#ccc);border-radius:8px 8px 25px 25px;box-shadow:0 15px 25px #0002;transition:.4s}
-.mug:after{content:"";position:absolute;right:-47px;top:35px;width:60px;height:85px;border:14px solid #eee;border-left:0;border-radius:0 35px 35px 0}
-.print{position:absolute;left:20px;top:45px;width:125px;height:105px;background:white;border:1px dashed #bbb;display:grid;place-items:center;overflow:hidden;text-align:center;color:#777;font-size:12px;padding:5px}
-.print img{width:100%;height:100%;object-fit:cover}
-.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}
-label{font-size:11px;font-weight:bold;color:#555;display:grid;gap:6px}
-input,select{width:100%;padding:11px;border:1px solid #ddd;border-radius:9px;background:white}
-.full{grid-column:1/-1}
-.editorbuttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
-.editorbuttons button{border:0;background:#171717;color:white;padding:12px;border-radius:9px;font-size:11px;font-weight:bold}
-.note{font-size:10px;color:#888;margin-top:10px;line-height:1.5}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.feature{background:white;border:1px solid #eee;padding:23px;border-radius:16px}
-.feature h3{margin:12px 0;font-size:15px}
-.feature p{font-size:12px;color:#888;line-height:1.7}
-.contact{background:#e7efd7;border-radius:22px;padding:35px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.contact h2{font-size:35px;margin:10px 0}
-.contact p{font-size:13px;color:#66705b;line-height:1.7}
-footer{background:#171717;color:white;margin-top:50px;padding:40px 0}
-.foot{display:grid;grid-template-columns:1fr 1fr 1fr;gap:25px}
-.foot p{font-size:12px;color:#aaa;line-height:2;margin-top:12px}
-.foot h4{font-size:12px}
-.copy{border-top:1px solid #444;margin-top:25px;padding-top:18px;color:#888;font-size:11px}
-@media(max-width:750px){
- .links{display:none}.hero{grid-template-columns:1fr;padding:40px 0}.heroimg{height:300px}
- .categories{grid-template-columns:1fr 1fr}.cat{height:160px}
- .products{grid-template-columns:1fr 1fr}
- .custom{grid-template-columns:1fr;padding:20px}.custom h2{font-size:35px}
- .features{grid-template-columns:1fr}
- .contact{align-items:flex-start;flex-direction:column}
- .foot{grid-template-columns:1fr}
+body{background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit}
+button{cursor:pointer}
+::selection{background:#c9ad7c;color:#080808}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+.cursor-glow{position:fixed;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,rgba(201,173,124,.09),transparent 70%);pointer-events:none;transform:translate(-50%,-50%);z-index:0}
+nav{position:fixed;top:0;left:0;width:100%;z-index:30;padding:20px 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.07);background:rgba(8,9,10,.55);backdrop-filter:blur(22px)}
+.logo{font-size:19px;font-weight:700;letter-spacing:5px}
+.logo span{display:block;font-size:8px;letter-spacing:5px;color:var(--gold);margin-top:4px}
+.navlinks{display:flex;gap:32px;color:#c5c5c5;font-size:12px}
+.navlinks a:hover{color:white}
+.nav-cta{border:1px solid rgba(255,255,255,.25);padding:11px 19px;border-radius:30px;font-size:11px;transition:.3s}
+.nav-cta:hover{background:white;color:#080808}
+.hero{min-height:100svh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:130px 20px 80px;background:radial-gradient(ellipse at 50% 60%,#24211b 0%,#101112 40%,#070809 75%)}
+.hero:before{content:"";position:absolute;width:650px;height:650px;border-radius:50%;border:1px solid rgba(255,255,255,.055);box-shadow:0 0 100px rgba(201,173,124,.08),inset 0 0 100px rgba(201,173,124,.04)}
+.hero:after{content:"";position:absolute;width:900px;height:900px;border-radius:50%;border:1px solid rgba(255,255,255,.035)}
+.hero-content{position:relative;z-index:3;max-width:900px}
+.eyebrow{color:var(--gold);font-size:10px;letter-spacing:5px;text-transform:uppercase;margin-bottom:25px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(52px,9vw,112px);line-height:.98;font-weight:500;letter-spacing:-3px}
+h1 em{color:var(--accent);font-weight:500}
+.hero-desc{color:#a5a6a6;max-width:440px;margin:25px auto 30px;font-size:14px;line-height:1.9}
+.primary-btn{display:inline-flex;align-items:center;gap:18px;background:#e9e4da;color:#111;padding:16px 25px;border-radius:40px;font-size:11px;font-weight:700;letter-spacing:1px;transition:.3s}
+.primary-btn:hover{transform:translateY(-4px);box-shadow:0 12px 35px #c9ad7c33}
+.primary-btn span{font-size:18px}
+.hero-product{position:absolute;width:260px;height:280px;left:50%;top:55%;transform:translate(-50%,-50%);z-index:1;opacity:.24;pointer-events:none}
+.frame-3d{position:absolute;width:180px;height:210px;left:50%;top:50%;transform:translate(-50%,-50%) rotateY(-18deg) rotateX(8deg);border:10px solid #b9a47d;background:linear-gradient(145deg,#3c3a34,#111);box-shadow:20px 30px 70px #000;animation:float 6s ease-in-out infinite}
+.frame-3d:before{content:"";position:absolute;inset:8px;background:linear-gradient(145deg,#c3a77c,#4d514b 45%,#181b1a);border:4px solid #111}
+.frame-3d:after{content:"YOUR MOMENT";position:absolute;inset:0;display:grid;place-items:center;font-family:'Playfair Display';font-size:17px;color:white;letter-spacing:2px;text-shadow:0 2px 10px #000}
+@keyframes float{0%,100%{margin-top:0;transform:translate(-50%,-50%) rotateY(-18deg) rotateX(8deg)}50%{margin-top:-22px;transform:translate(-50%,-50%) rotateY(18deg) rotateX(4deg)}}
+.hero-bottom{position:absolute;bottom:28px;left:0;width:100%;text-align:center;color:#777;font-size:9px;letter-spacing:4px}
+.scroll-line{width:1px;height:36px;background:linear-gradient(var(--gold),transparent);margin:12px auto 0}
+.world{position:relative;min-height:100vh;padding:130px 7% 110px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#24211d,#101112 55%,#080909)}
+.world:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 96%,rgba(255,255,255,.05) 97%);background-size:100% 55px;mask-image:linear-gradient(transparent,#000 35%,#000)}
+.section-head{position:relative;z-index:2;text-align:center;max-width:700px;margin:0 auto 65px}
+.section-head h2{font-family:'Playfair Display';font-size:clamp(38px,6vw,72px);font-weight:500;line-height:1.1}
+.section-head h2 em{color:var(--gold)}
+.section-head p{color:var(--muted);font-size:13px;line-height:1.9;margin-top:18px}
+.world-grid{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1200px;margin:auto}
+.product-card{position:relative;min-height:310px;padding:17px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.025));backdrop-filter:blur(18px);overflow:hidden;transition:.5s;transform-style:preserve-3d}
+.product-card:hover{transform:translateY(-10px) rotateX(3deg);border-color:#c9ad7c77;box-shadow:0 25px 60px #0008}
+.product-art{height:205px;display:grid;place-items:center;position:relative;overflow:hidden;border-radius:13px;background:radial-gradient(circle at 50% 40%,#34312a,#111312 70%)}
+.product-art img{width:100%;height:100%;object-fit:cover;transition:.7s;filter:saturate(.8)}
+.product-card:hover .product-art img{transform:scale(1.08)}
+.product-name{font-family:'Playfair Display';font-size:20px;margin-top:18px}
+.product-sub{font-size:10px;color:#929292;margin-top:6px}
+.card-arrow{position:absolute;right:18px;bottom:19px;width:32px;height:32px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center}
+.device-world{position:relative;padding:130px 6%;background:linear-gradient(180deg,#080909,#121313 55%,#080909);overflow:hidden}
+.device-layout{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:55px}
+.device-copy h2{font-family:'Playfair Display';font-weight:500;font-size:clamp(40px,5vw,66px);line-height:1.08}
+.device-copy h2 em{color:var(--gold)}
+.device-copy p{color:var(--muted);font-size:13px;line-height:2;margin:22px 0 28px}
+.device-stage{position:relative;min-height:420px;display:flex;align-items:center;justify-content:center;perspective:1000px}
+.laptop{width:min(100%,530px);position:relative;transform:rotateY(-10deg) rotateX(4deg);filter:drop-shadow(0 30px 35px #000)}
+.laptop-screen{height:310px;border:9px solid #343638;border-bottom:13px solid #222;border-radius:13px 13px 5px 5px;background:#0c0e0f;overflow:hidden;position:relative}
+.laptop-screen img{width:100%;height:100%;object-fit:cover}
+.laptop-base{height:14px;background:linear-gradient(#777,#272727 45%,#111);width:110%;margin-left:-5%;border-radius:2px 2px 15px 15px}
+.phone{position:absolute;width:120px;height:240px;right:-5px;bottom:0;border:6px solid #555;border-radius:25px;background:#111;padding:7px;transform:rotate(8deg);box-shadow:0 25px 45px #000;z-index:3}
+.phone-screen{width:100%;height:100%;border-radius:16px;overflow:hidden;position:relative;background:#202020}
+.phone-screen img{width:100%;height:100%;object-fit:cover}
+.phone-notch{position:absolute;top:4px;left:35px;width:40px;height:9px;background:#050505;border-radius:10px;z-index:2}
+.floating-label{position:absolute;top:15px;right:0;border:1px solid var(--line);border-radius:40px;padding:11px 16px;background:#171818c9;backdrop-filter:blur(15px);font-size:10px;color:#d8c6a4}
+.custom{padding:130px 7%;background:radial-gradient(ellipse at 50% 20%,#29251e,#090a0a 65%)}
+.custom-layout{max-width:1050px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.custom-preview{min-height:420px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(140deg,#ffffff13,#ffffff03);display:grid;place-items:center;overflow:hidden;position:relative}
+.preview-frame{width:210px;height:255px;border:12px solid #c1a77e;background:#171918;box-shadow:0 30px 70px #000;position:relative;transform:rotateY(-15deg);transition:.4s}
+.preview-frame img{width:100%;height:100%;object-fit:cover}
+.preview-frame .preview-text{position:absolute;bottom:8px;left:0;width:100%;text-align:center;font-size:12px;color:white;text-shadow:0 2px 5px #000}
+.custom-form h2{font-family:'Playfair Display';font-size:48px;font-weight:500}
+.custom-form p{font-size:12px;color:var(--muted);line-height:1.8;margin:12px 0 25px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:10px;color:#bbb;margin-bottom:8px;letter-spacing:1px}
+.field input,.field select{width:100%;padding:14px 15px;background:#ffffff0b;border:1px solid var(--line);border-radius:10px;color:white;outline:none}
+.field select option{background:#111}
+.upload{display:block;padding:14px;border:1px dashed #ffffff44;border-radius:10px;color:#aaa;font-size:11px;cursor:pointer}
+.upload input{display:none}
+.submit-btn{width:100%;padding:16px;border:0;border-radius:40px;background:#e9e4da;color:#111;font-weight:700;font-size:11px;letter-spacing:1px;margin-top:8px}
+.about{padding:100px 7%;text-align:center;background:#080909}
+.about h2{font-family:'Playfair Display';font-size:45px;font-weight:500}
+.about p{max-width:580px;margin:18px auto;color:var(--muted);font-size:13px;line-height:2}
+footer{padding:55px 7% 25px;background:#050606;border-top:1px solid #ffffff12}
+.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.footer-brand{font-size:20px;letter-spacing:5px;font-weight:700}
+.footer-brand small{display:block;font-size:9px;letter-spacing:3px;color:var(--gold);margin-top:7px}
+.footer-info{font-size:11px;color:#999;line-height:2}
+.footer-bottom{border-top:1px solid #ffffff12;margin-top:40px;padding-top:20px;color:#666;font-size:10px;display:flex;justify-content:space-between;gap:20px}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:900px){
+ .world-grid{grid-template-columns:repeat(2,1fr)}
+ .device-layout,.custom-layout{grid-template-columns:1fr}
+ .device-copy{text-align:center}
+ .device-stage{margin-top:20px}
+ .phone{right:2%}
 }
-@media(max-width:420px){
- .heading{font-size:32px}.products{gap:9px}
- .product img{height:145px}.productbody{padding:10px}
- .productbody h3{font-size:13px}.productbody p{font-size:10px}
- .productbody button{float:none;margin-top:8px}
- .controls{grid-template-columns:1fr}.full{grid-column:auto}
- h1{letter-spacing:-3px}
+@media(max-width:560px){
+ nav{padding:16px 5%}.navlinks{display:none}.logo{font-size:16px}
+ .hero{min-height:92svh}
+ .hero:before{width:400px;height:400px}
+ .hero-product{top:53%;transform:translate(-50%,-50%) scale(.8)}
+ .hero-content{margin-top:-25px}
+ .world,.device-world,.custom{padding:95px 5%}
+ .world-grid{gap:10px}
+ .product-card{min-height:245px;padding:10px}
+ .product-art{height:150px}
+ .product-name{font-size:17px}
+ .product-sub{font-size:9px}
+ .section-head{margin-bottom:35px}
+ .device-stage{min-height:300px}
+ .laptop-screen{height:210px}
+ .phone{width:85px;height:175px;right:-2px}
+ .floating-label{right:0;font-size:8px}
+ .custom-preview{min-height:330px}
+ .custom-form h2{font-size:40px}
+ .footer-bottom{flex-direction:column}
 }
 </style>
 </head>
 <body>
+<div class="noise"></div>
+<div class="cursor-glow" id="glow"></div>
 
-<div class="top">PERSONALISED GIFTS MADE WITH LOVE · BHADRACHALAM</div>
-
-<nav class="wrap">
- <a href="#" class="logo">SUN<span>FRAMES.</span></a>
- <div class="links">
-  <a href="#shop">Shop</a>
-  <a href="#design">Customize</a>
-  <a href="#about">About</a>
-  <a href="#contact">Contact</a>
+<nav>
+ <a href="#" class="logo">SUNFRAMES<span>GIFTS MADE PERSONAL</span></a>
+ <div class="navlinks">
+  <a href="#world">EXPLORE</a>
+  <a href="#experience">EXPERIENCE</a>
+  <a href="#customise">CUSTOMISE</a>
  </div>
- <a class="btn" target="_blank" href="https://wa.me/919494922922">WhatsApp ↗</a>
+ <a class="nav-cta" href="https://wa.me/919494922922" target="_blank">LET'S CREATE ↗</a>
 </nav>
 
-<main>
-<section class="wrap hero">
- <div>
-  <div class="tag">YOUR IDEA. OUR CREATIVITY.</div>
-  <h1>Make it<br><span>personal.</span><br>Make it last.</h1>
-  <p>Turn your favourite photos and memories into beautiful personalised gifts. Discover custom photo frames, unique keepsakes and memorable mementoes.</p>
-  <div class="actions">
-   <a class="btn orange" href="#design">Create your gift ↗</a>
-   <a class="btn" href="#shop">Explore collection</a>
+<section class="hero">
+ <div class="hero-product"><div class="frame-3d"></div></div>
+ <div class="hero-content">
+  <div class="eyebrow">A LITTLE MAGIC. A LOT OF MEANING.</div>
+  <h1>Make moments<br><em>immortal.</em></h1>
+  <p class="hero-desc">Not just gifts. Pieces of your story, beautifully made, thoughtfully personalised and made to last forever.</p>
+  <a class="primary-btn" href="#world">ENTER THE GIFT WORLD <span>↘</span></a>
+ </div>
+ <div class="hero-bottom">SCROLL TO EXPLORE <div class="scroll-line"></div></div>
+</section>
+
+<section class="world" id="world">
+ <div class="section-head reveal">
+  <div class="eyebrow">WELCOME TO OUR WORLD</div>
+  <h2>Every gift has a<br><em>story to tell.</em></h2>
+  <p>Explore a collection of personalised creations. From your favourite memories to everyday essentials, make every piece uniquely yours.</p>
+ </div>
+ <div class="world-grid">
+  <a class="product-card reveal" href="#customise">
+   <div class="product-art"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=85" alt="Personalised photo frame"></div>
+   <div class="product-name">Photo Frames</div><div class="product-sub">YOUR MEMORIES, BEAUTIFULLY FRAMED</div><span class="card-arrow">↗</span>
+  </a>
+  <a class="product-card reveal" href="#customise">
+   <div class="product-art"><img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=85" alt="Custom mug"></div>
+   <div class="product-name">Custom Mugs</div><div class="product-sub">A MEMORY IN EVERY SIP</div><span class="card-arrow">↗</span>
+  </a>
+  <a class="product-card reveal" href="#customise">
+   <div class="product-art"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=85" alt="Personalised stationery"></div>
+   <div class="product-name">Personalised Gifts</div><div class="product-sub">MADE FOR SOMEONE SPECIAL</div><span class="card-arrow">↗</span>
+  </a>
+  <a class="product-card reveal" href="#customise">
+   <div class="product-art"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=85" alt="Custom bottle"></div>
+   <div class="product-name">Custom Keepsakes</div><div class="product-sub">LITTLE THINGS, BIG MEANING</div><span class="card-arrow">↗</span>
+  </a>
+ </div>
+</section>
+
+<section class="device-world" id="experience">
+ <div class="device-layout">
+  <div class="device-copy reveal">
+   <div class="eyebrow">YOUR IDEA. YOUR DESIGN.</div>
+   <h2>See your gift<br>come to <em>life.</em></h2>
+   <p>Imagine your favourite photo on a mug, your special message on a keepsake, or your memories inside a beautiful frame. Your creativity starts here.</p>
+   <a href="#customise" class="primary-btn">CREATE YOUR GIFT ↗</a>
   </div>
- </div>
- <div class="heroimg">
-  <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=1100&q=85" alt="Gift collection">
-  <div class="sticker">Made to mean more ✦</div>
- </div>
-</section>
-
-<section class="wrap" id="shop">
- <div class="tag">FIND SOMETHING SPECIAL</div>
- <h2 class="heading">Shop by category.</h2>
- <div class="categories">
-  <a class="cat" href="#design"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80" alt="Frames"><b>Photo Frames</b></a>
-  <a class="cat" href="#design"><img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?auto=format&fit=crop&w=600&q=80" alt="Gifts"><b>Custom Gifts</b></a>
-  <a class="cat" href="#design"><img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=600&q=80" alt="Mementoes"><b>Mementoes</b></a>
-  <a class="cat" href="#design"><img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=600&q=80" alt="Gift ideas"><b>Gift Ideas</b></a>
- </div>
-</section>
-
-<section class="wrap">
- <div class="tag">CUSTOMER FAVOURITES</div>
- <h2 class="heading">Gifts that tell a story.</h2>
- <div class="products">
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=700&q=80" alt="Photo frame">
-   <div class="productbody"><h3>Personalised Photo Frame</h3><p>Your favourite moment, beautifully framed.</p><span class="price">Ask for price</span><button onclick="selectGift('Photo Frame')">Customise ↗</button></div>
-  </article>
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1577937927133-66ef06acdf18?auto=format&fit=crop&w=700&q=80" alt="Custom mug">
-   <div class="productbody"><h3>Custom Photo Mug</h3><p>A little memory with every sip.</p><span class="price">Ask for price</span><button onclick="selectGift('Custom Photo Mug')">Customise ↗</button></div>
-  </article>
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=80" alt="Personalised gift">
-   <div class="productbody"><h3>Personalised Keepsake</h3><p>A thoughtful gift made uniquely yours.</p><span class="price">Ask for price</span><button onclick="selectGift('Personalised Keepsake')">Customise ↗</button></div>
-  </article>
- </div>
-</section>
-
-<section class="wrap" id="design">
- <div class="custom">
-  <div>
-   <div class="tag" style="color:#d8ff72">YOUR CREATIVITY, YOUR GIFT</div>
-   <h2>Design a gift that feels like you.</h2>
-   <p>Upload your photo, add a personal message and preview your idea. Send your request directly to our team on WhatsApp to confirm the final product and price.</p>
-   <div class="steps">① Choose your gift<br>② Upload your photo or message<br>③ Send your request on WhatsApp</div>
-  </div>
-  <div class="editor">
-   <div class="editorhead"><span>✦ LIVE GIFT PREVIEW</span><span>DESIGN STUDIO</span></div>
-   <div class="stage">
-    <div class="mug" id="mug">
-     <div class="print" id="preview">Your photo<br>goes here ♡</div>
+  <div class="device-stage reveal">
+   <div class="floating-label">✦ YOUR PERSONAL GIFT STUDIO</div>
+   <div class="laptop">
+    <div class="laptop-screen">
+     <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=85" alt="Gift design preview on laptop">
+    </div>
+    <div class="laptop-base"></div>
+   </div>
+   <div class="phone">
+    <div class="phone-screen">
+     <div class="phone-notch"></div>
+     <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=500&q=85" alt="Gift preview on mobile">
     </div>
    </div>
-   <div class="controls">
-    <label class="full">Choose your product
-     <select id="gift">
-      <option>Custom Photo Mug</option>
-      <option>Photo Frame</option>
-      <option>Personalised Gift</option>
-      <option>Custom Memento</option>
-     </select>
-    </label>
-    <label>Upload your photo
-     <input type="file" id="photo" accept="image/*">
-    </label>
-    <label>Add your message
-     <input type="text" id="message" maxlength="45" placeholder="Forever memories...">
-    </label>
-   </div>
-   <div class="editorbuttons">
-    <button onclick="rotate()">↻ Rotate preview</button>
-    <button onclick="resetDesign()">Reset</button>
-    <button onclick="sendDesign()">WhatsApp booking ↗</button>
-   </div>
-   <p class="note">This is a concept preview. Our team will confirm the final print layout, availability and pricing before production.</p>
   </div>
  </div>
 </section>
 
-<section class="wrap" id="about">
- <div class="tag">THE SUNFRAMES TOUCH</div>
- <h2 class="heading">Little details. Big memories.</h2>
- <div class="features">
-  <article class="feature"><div>✦</div><h3>Made personal</h3><p>Add your favourite photos, names and messages to make every gift special.</p></article>
-  <article class="feature"><div>♡</div><h3>Made for moments</h3><p>Personalised frames, gifts and mementoes for birthdays and celebrations.</p></article>
-  <article class="feature"><div>↗</div><h3>Easy WhatsApp booking</h3><p>Share your idea with our team and confirm your order directly.</p></article>
+<section class="custom" id="customise">
+ <div class="section-head reveal">
+  <div class="eyebrow">MAKE IT YOURS</div>
+  <h2>Your imagination.<br><em>Our creation.</em></h2>
+  <p>Start with a product, add your personal touch and send your idea to our team on WhatsApp.</p>
+ </div>
+ <div class="custom-layout">
+  <div class="custom-preview reveal">
+   <div class="preview-frame" id="previewFrame">
+    <img id="previewImage" src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=85" alt="Your gift preview">
+    <div class="preview-text" id="previewText">Your special moment</div>
+   </div>
+  </div>
+  <div class="custom-form reveal">
+   <h2>Design your gift.</h2>
+   <p>Choose your gift, upload a photo and add a message. We'll help you bring it to life.</p>
+   <div class="field">
+    <label>CHOOSE YOUR PRODUCT</label>
+    <select id="giftType">
+     <option>Photo Frame</option>
+     <option>Custom Photo Mug</option>
+     <option>Mobile Cover</option>
+     <option>Personalised Gift</option>
+     <option>Memento</option>
+    </select>
+   </div>
+   <div class="field">
+    <label>YOUR PERSONAL MESSAGE</label>
+    <input id="giftMessage" type="text" placeholder="Write something meaningful..." maxlength="60">
+   </div>
+   <div class="field">
+    <label>UPLOAD YOUR PHOTO</label>
+    <label class="upload">＋ Choose your photo <input type="file" id="photoUpload" accept="image/*"></label>
+   </div>
+   <button class="submit-btn" onclick="sendWhatsApp()">SEND DESIGN ON WHATSAPP ↗</button>
+  </div>
  </div>
 </section>
 
-<section class="wrap" id="contact">
- <div class="contact">
-  <div><div class="tag">LET'S MAKE SOMETHING MEMORABLE</div>
-   <h2>Have a gift in mind?</h2>
-   <p>Share your idea and let us help you create something special.</p>
-  </div>
-  <a class="btn" target="_blank" href="https://wa.me/919494922922?text=Hello%20Sunframes%2C%20I%20want%20to%20customize%20a%20gift.">Chat on WhatsApp ↗</a>
- </div>
+<section class="about">
+ <div class="eyebrow">THE ART OF PERSONAL GIVING</div>
+ <h2>Made with meaning.</h2>
+ <p>At SUNFRAMES, we believe the best gifts are the ones that mean something. Bring us your ideas, your photos and your memories. We'll help turn them into something worth keeping.</p>
+ <a class="primary-btn" href="https://wa.me/919494922922" target="_blank">TALK TO OUR TEAM ↗</a>
 </section>
-</main>
 
 <footer>
- <div class="wrap">
-  <div class="foot">
-   <div><div class="logo">SUN<span>FRAMES.</span></div><p>Personalised photo frames, customised gifts and mementoes made for your favourite moments.</p></div>
-   <div><h4>CONTACT US</h4><p>+91 94949 22922<br>sunframesbcm@gmail.com</p></div>
-   <div><h4>VISIT OUR STORE</h4><p>Opp. New Market, beside KNR Megamart,<br>Charla Road, Bhadrachalam.</p><a target="_blank" href="https://www.google.com/maps/search/?api=1&query=Sunframes+Opp+New+Market+KNR+Megamart+Bhadrachalam">Get directions ↗</a></div>
+ <div class="footer-top">
+  <div class="footer-brand">SUNFRAMES<small>GIFTS MADE PERSONAL</small></div>
+  <div class="footer-info">
+   Opp. New Market, Beside KNR Megamart,<br>
+   Charla Road, Bhadrachalam.<br>
+   <a href="tel:+919494922922">+91 94949 22922</a><br>
+   <a href="mailto:sunframesbcm@gmail.com">sunframesbcm@gmail.com</a>
   </div>
-  <div class="copy">© 2026 SUNFRAMES. All rights reserved.</div>
  </div>
+ <div class="footer-bottom"><span>© 2026 SUNFRAMES. ALL RIGHTS RESERVED.</span><span>MADE FOR YOUR MOMENTS.</span></div>
 </footer>
 
 <script>
-let imageData='';
-const photo=document.getElementById('photo');
-const message=document.getElementById('message');
-const preview=document.getElementById('preview');
-const mug=document.getElementById('mug');
+const glow=document.getElementById('glow');
+document.addEventListener('mousemove',e=>{
+ glow.style.left=e.clientX+'px';
+ glow.style.top=e.clientY+'px';
+});
 
-function updatePreview(){
- if(imageData){
-  preview.innerHTML='<img src="'+imageData+'" alt="Your uploaded design">';
- }else{
-  preview.textContent=message.value||'Your photo goes here ♡';
- }
-}
-photo.addEventListener('change',function(){
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('visible');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.13});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+const giftMessage=document.getElementById('giftMessage');
+giftMessage.addEventListener('input',()=>{
+ document.getElementById('previewText').textContent=giftMessage.value||'Your special moment';
+});
+
+document.getElementById('photoUpload').addEventListener('change',function(){
  const file=this.files[0];
  if(!file)return;
- if(!file.type.startsWith('image/')){alert('Please upload an image.');return;}
- if(file.size>8*1024*1024){alert('Choose an image below 8 MB.');return;}
+ if(!file.type.startsWith('image/'))return alert('Please choose an image file.');
  const reader=new FileReader();
- reader.onload=function(){imageData=reader.result;updatePreview();};
+ reader.onload=e=>document.getElementById('previewImage').src=e.target.result;
  reader.readAsDataURL(file);
 });
-message.addEventListener('input',updatePreview);
 
-let rotation=0;
-function rotate(){
- rotation+=45;
- mug.style.transform='rotateY('+rotation+'deg) rotateX(-5deg)';
+function sendWhatsApp(){
+ const product=document.getElementById('giftType').value;
+ const message=document.getElementById('giftMessage').value.trim();
+ const photo=document.getElementById('photoUpload').files[0];
+ let text='Hello SUNFRAMES! I would like to customise a gift.\\n\\nProduct: '+product+'\\nPersonal message: '+(message||'Not decided yet')+'\\n';
+ text+='Please guide me with the design and price.';
+ if(photo)text+='\\nI have selected a photo. I will attach it in this WhatsApp chat.';
+ window.open('https://wa.me/919494922922?text='+encodeURIComponent(text),'_blank');
 }
-function resetDesign(){
- imageData='';
- photo.value='';
- message.value='';
- rotation=0;
- mug.style.transform='none';
- updatePreview();
-}
-function selectGift(name){
- document.getElementById('gift').value=name;
- document.getElementById('design').scrollIntoView({behavior:'smooth'});
-}
-function sendDesign(){
- const product=document.getElementById('gift').value;
- const text=message.value.trim();
- let msg='Hello SUNFRAMES! I want to customise a gift.%0A%0AProduct: '+encodeURIComponent(product);
- if(text)msg+='%0AMy custom text: '+encodeURIComponent(text);
- msg+='%0A%0AI will share my photo/design with you. Please confirm price and order details.';
- window.open('https://wa.me/919494922922?text='+msg,'_blank');
-}
-updatePreview();
+
+document.querySelectorAll('.product-card').forEach(card=>{
+ card.addEventListener('mousemove',e=>{
+  const r=card.getBoundingClientRect();
+  const x=(e.clientX-r.left)/r.width-.5;
+  const y=(e.clientY-r.top)/r.height-.5;
+  card.style.transform=`translateY(-8px) rotateX(${-y*7}deg) rotateY(${x*7}deg)`;
+ });
+ card.addEventListener('mouseleave',()=>card.style.transform='');
+});
 </script>
 </body>
 </html>
